@@ -215,6 +215,78 @@ h3 {
 .top nav a:hover {
   text-decoration: underline;
 }
+/* The page you're on: bold and underlined, so it doesn't rest on color. */
+.top nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* Deep Dive: a way back, a contents list of the app's pages, and room under the sticky header for each jump. */
+.back {
+  font-size: 0.87rem;
+  margin: 0 0 18px;
+}
+.toc {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 var(--gap);
+  margin-top: 40px;
+  border-top: 3px solid var(--wf-ink);
+  padding-top: 14px;
+}
+.toc h2 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--wf-muted);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--wf-ink);
+}
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc li {
+  border-bottom: 1px solid var(--wf-rule);
+}
+.toc a {
+  display: block;
+  padding: 9px 0;
+  text-decoration: none;
+}
+.toc a:hover {
+  text-decoration: underline;
+}
+.feature[id],
+.also[id] {
+  scroll-margin-top: 72px;
+}
+.cta.next {
+  margin-top: 44px;
+}
+/* On the overview: a link from each of the three things to its pages on the Deep Dive. */
+.more-link {
+  font-weight: 600;
+}
+.deep-link {
+  margin: 28px 0 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--wf-ink);
+  border-bottom: 1px solid var(--wf-rule);
+}
+.deep-link a {
+  font-weight: 700;
+}
+.deep-link span {
+  display: block;
+  font-size: 0.87rem;
+  color: var(--wf-muted);
+  margin-top: 2px;
+}
 .theme {
   font: inherit;
   font-size: 0.87rem;
@@ -320,9 +392,15 @@ h3 {
 .shot {
   margin: 0;
 }
+/* Cropped screenshots show at their own size (never stretched past it); the full Dashboard shrinks to fit. */
 .shot img {
   border: 1px solid var(--wf-rule);
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+}
+/* A small screenshot that belongs to a sentence sits in the text column, under that sentence. */
+.inline-shot {
+  margin-top: 24px;
 }
 .shot figcaption {
   font-size: 0.87rem;
@@ -454,15 +532,51 @@ section {
 .feature:nth-of-type(even) {
   grid-template-columns: minmax(0, 8fr) minmax(0, 5fr);
 }
-.feature:nth-of-type(even) .shot {
+.feature:nth-of-type(even) > .shot {
   order: -1;
 }
 .feature h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
   font-size: 1.6rem;
   font-weight: 800;
   letter-spacing: -0.02em;
   padding-bottom: 8px;
-  border-bottom: 1px solid var(--wf-ink);
+  border-bottom: 3px solid var(--wf-ink);
+}
+
+/* "Show more" sections: the detail is there for whoever wants it, out of the way for everyone else. */
+details.more {
+  margin-top: 28px;
+  border-top: 1px solid var(--wf-ink);
+  border-bottom: 1px solid var(--wf-rule);
+}
+details.more > summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 12px 0;
+}
+details.more > summary:hover {
+  text-decoration: underline;
+}
+details.more[open] > summary {
+  border-bottom: 1px solid var(--wf-rule);
+}
+details.more .terms {
+  margin-top: 0;
+  border-top: 0;
+}
+details.more > :last-child {
+  margin-bottom: 16px;
+}
+/* The toggle's own bottom rule closes the list, so its last row doesn't draw a second one. */
+details.more .terms .term:last-child,
+details.more > .rows:last-child li:last-child {
+  border-bottom: 0;
+}
+.setup {
+  max-width: 46em;
 }
 .feature .ask {
   font-family: var(--wf-prose);
@@ -744,7 +858,7 @@ pre {
   .feature:nth-of-type(even) {
     grid-template-columns: minmax(0, 1fr);
   }
-  .feature:nth-of-type(even) .shot {
+  .feature:nth-of-type(even) > .shot {
     order: 0;
   }
 }
@@ -792,14 +906,28 @@ pre {
     grid-template-columns: minmax(0, 1fr);
   }
   .also,
+  .toc,
   .term,
   .disclaimer {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .toc div + div h2 {
+    margin-top: 24px;
   }
   section {
     padding-top: 56px;
   }
   .section-head h2 {
     font-size: 1.8rem;
+  }
+  /* A two-column screenshot would shrink past reading size: show its left column (396 of 774 pixels) instead. */
+  .shot.left-half {
+    overflow: hidden;
+    border: 1px solid var(--wf-rule);
+  }
+  .shot.left-half img {
+    border: 0;
+    width: 195.5%;
+    max-width: none;
   }
 }

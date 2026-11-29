@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Deep dive: Wayfinder Finance</title>
+    <meta
+      name="description"
+      content="Every page of Wayfinder Finance in detail: what each one answers and what it shows."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="theme.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="index.html"><img src="favicon.svg" alt="" width="28" height="28" />Wayfinder Finance</a>
+        <nav aria-label="Sections">
+          <a href="index.html#features">What it does</a>
+          <a href="deep-dive.html" aria-current="page">Deep dive</a>
+          <a href="index.html#privacy">Privacy</a>
+          <a href="index.html#download">Download</a>
+        </nav>
+        <button class="theme" id="theme" type="button" hidden>Dark theme</button>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <div class="head">
+        <p class="back"><a href="index.html">← Back to the overview</a></p>
+        <h1>Every page, in detail.</h1>
+        <p class="lede">
+          What each page of the app answers and what it shows. Each page opens with its headline figures, then up to
+          three numbered readings.
+        </p>
+
+        <nav class="toc" aria-label="Pages">
+          <div>
+            <h2>Overview and money</h2>
+            <ol>
+              <li><a href="#dashboard">Dashboard</a></li>
+              <li><a href="#cashflow">Cash Flow</a></li>
+              <li><a href="#accounts">Accounts</a></li>
+              <li><a href="#investments">Investments</a></li>
+              <li><a href="#goals">Goals</a></li>
+            </ol>
+          </div>
+          <div>
+            <h2>Planning</h2>
+            <ol>
+              <li><a href="#retirement">Retirement</a></li>
+              <li><a href="#advisor">Advisor</a></li>
+              <li><a href="#college">College</a></li>
+            </ol>
+          </div>
+          <div>
+            <h2>Assistant and settings</h2>
+            <ol>
+              <li><a href="#chat">Chat</a></li>
+              <li><a href="#reminders">Check-in reminders</a></li>
+              <li><a href="#also">Also in the app</a></li>
+            </ol>
+          </div>
+        </nav>
+      </div>
+
+      <section id="pages" aria-label="The app's pages">
+        <article class="feature" id="dashboard">
+          <div>
+            <div class="tag">Overview</div>
+            <h3>Dashboard</h3>
+            <p class="ask">Where do things stand right now?</p>
+            <p>
+              Net worth, monthly surplus, savings rate and retirement success at a glance. How your wealth splits across
+              tax buckets, how this month's spending is pacing, and a <strong>Path to FI</strong>: your FI number, how far
+              along you are, and Coast FI.
+            </p>
+            <p>
+              A list of things that need attention: uncategorized transactions, stale balances, price increases, and the
+              yearly check-in when it's due.
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/dashboard-light.png" width="1440" height="900" loading="lazy" alt="The Dashboard: a strip of four headline figures (plan on track, net worth, monthly surplus, things that need you) above three numbered readings: where you stand, what changed this month, and what needs you." />
+            <img class="dark" src="img/dashboard-dark.png" width="1440" height="900" loading="lazy" alt="The Dashboard's three readings in the dark theme." />
+          </figure>
+        </article>
+
+        <article class="feature" id="cashflow">
+          <div>
+            <div class="tag">Money</div>
+            <h3>Cash Flow</h3>
+            <p class="ask">Where does my money go?</p>
+            <p>
+              Monthly spending by type (fixed, everyday essentials, discretionary), and a Sankey diagram of where income
+              went: from gross pay through taxes and savings taken from pay, to spending by kind and what was left over.
+              Click any month to see and fix the transactions behind it.
+            </p>
+            <ul>
+              <li><strong>Transactions:</strong> sort uncategorized merchants, search and edit anything. A fix can apply to the whole merchant and to future imports.</li>
+              <li><strong>Recurring:</strong> bills and subscriptions found automatically, with cadence, next expected date and price changes.</li>
+              <li><strong>Budgets:</strong> a pace marker per category. Bills like rent are judged on the full month.</li>
+              <li><strong>Import and Rules:</strong> drop in statement CSVs; repeated files and overlapping rows are skipped. Preview exactly which transactions a rule will change before you save it.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/page-cashflow-light.png" width="1440" height="900" loading="lazy" alt="Cash Flow: monthly spending bars by type on the left, and a Sankey diagram on the right showing gross pay flowing into taxes, pre-tax savings, spending by kind, college and goal savings, and surplus." />
+            <img class="dark" src="img/page-cashflow-dark.png" width="1440" height="900" loading="lazy" alt="Cash Flow with its Sankey diagram, in the dark theme." />
+          </figure>
+        </article>
+
+        <article class="feature" id="accounts">
+          <div>
+            <div class="tag">Money</div>
+            <h3>Accounts</h3>
+            <p class="ask">What do I own, and where does it sit?</p>
+            <p>
+              Balances by account, how investments split across taxable, traditional, Roth and HSA accounts, and positions
+              imported from brokerage exports. Each account type gets the controls that fit it: positions for investments,
+              one balance for checking and savings, loan terms for debts.
+            </p>
+            <p>
+              Loans and credit-card balances count against net worth, with a payoff planner that compares extra payments,
+              avalanche and snowball.
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/page-accounts-light.png" width="1440" height="900" loading="lazy" alt="Accounts: net worth, invested, cash and owed in the strip, accounts grouped by kind, and totals for net worth, retirement-investable money, cash reserves, real-estate equity and debt." />
+            <img class="dark" src="img/page-accounts-dark.png" width="1440" height="900" loading="lazy" alt="Accounts in the dark theme." />
+          </figure>
+        </article>
+
+        <article class="feature" id="investments">
+          <div>
+            <div class="tag">Money</div>
+            <h3>Investments</h3>
+            <p class="ask">Is my money invested the way I mean it to be?</p>
+            <ul>
+              <li><strong>Your mix</strong> against a target you choose, and the trades that would rebalance it, made inside 401(k)s, IRAs and HSAs first so selling owes no tax.</li>
+              <li><strong>Asset location:</strong> the yearly tax your taxable account's income costs at your rates, and how much less it would be with the same mix placed differently.</li>
+              <li><strong>Fees:</strong> each fund's expense ratio, what it costs this year and by retirement, and an option to include fees in the plan's returns.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/page-investments-light.png" width="1440" height="900" loading="lazy" alt="Investments: your mix, where holdings sit for taxes with the yearly tax drag and a possible saving, and what your funds charge." />
+            <img class="dark" src="img/page-investments-dark.png" width="1440" height="900" loading="lazy" alt="Investments in the dark theme." />
+          </figure>
+        </article>
+
+        <article class="feature" id="goals">
+          <div>
+            <div class="tag">Money</div>
+            <h3>Goals</h3>
+            <p class="ask">Am I saving enough for the things before retirement?</p>
+            <p>
+              Savings goals with their progress and the monthly amount needed to hit each target date. A goal can take its
+              progress from an account's balance, and needs come before wants in the Advisor's steps.
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/page-goals-light.png" width="1440" height="900" loading="lazy" alt="Goals: amount saved, what the deadlines need each month and what you contribute, with each goal's progress bar and a form to add a goal." />
+            <img class="dark" src="img/page-goals-dark.png" width="1440" height="900" loading="lazy" alt="Goals in the dark theme." />
+          </figure>
+        </article>
+
+        <article class="feature" id="retirement">
+          <div>
+            <div class="tag">Planning</div>
+            <h3>Retirement</h3>
+            <p class="ask">Will my money last?</p>
+            <p>
+              Thousands of simulated market paths, shown as a range of outcomes in today's dollars, including taxes, Social
+              Security, required minimum distributions, pre-Medicare healthcare and Medicare IRMAA surcharges. Move any
+              input to explore a what-if; results are compared against your saved plan until you save.
+            </p>
+            <ul>
+              <li><strong>Income by age:</strong> what pays for each year, and how much goes to taxes.</li>
+              <li><strong>Bridge to 59½:</strong> for early retirement, what pays for the years before 401(k) and IRA money is penalty-free.</li>
+              <li><strong>Insights:</strong> your path to financial independence and which inputs move your odds the most.</li>
+              <li><strong>Roth conversions</strong> and <strong>Social Security:</strong> strategies side by side, and the result for every claiming age from 62 to 70.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/page-retirement-light.png" width="1440" height="900" loading="lazy" alt="Retirement: plan inputs on the left, the success rate and median outcomes at the top, and a Monte Carlo projection chart with 10th to 90th and 25th to 75th percentile bands and the median line." />
+            <img class="dark" src="img/page-retirement-dark.png" width="1440" height="900" loading="lazy" alt="Retirement's Monte Carlo projection in the dark theme." />
+          </figure>
+        </article>
+
+        <article class="feature" id="advisor">
+          <div>
+            <div class="tag">Planning</div>
+            <h3>Advisor</h3>
+            <p class="ask">What should I do next, and what if…?</p>
+            <p>
+              Prioritized recommendations: high-interest debt, emergency fund, idle cash, maxing your 401(k) and HSA,
+              catch-up contributions, backdoor Roth and plan risk. What-if scenarios for a sabbatical, relocating to
+              another state, or buying a rental property, each measured against your saved plan.
+            </p>
+            <p>
+              <strong>This year</strong> tracks what you've contributed against your plan and each limit, and holds the
+              yearly check-in.
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/page-advisor-light.png" width="1440" height="900" loading="lazy" alt="Advisor: the order of steps from budget to other goals, the current step explained, and what else is coming up." />
+            <img class="dark" src="img/page-advisor-dark.png" width="1440" height="900" loading="lazy" alt="Advisor in the dark theme." />
+          </figure>
+        </article>
+
+        <article class="feature" id="college">
+          <div>
+            <div class="tag">Planning</div>
+            <h3>College</h3>
+            <p class="ask">How much should go into each 529?</p>
+            <p>
+              Each child's chance of being covered, a recommended monthly contribution, the projected 529 balance by age,
+              and the trade-off between falling short and over-saving.
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/page-college-light.png" width="1440" height="900" loading="lazy" alt="College: 529 balances and contributions, a field of 100 dots showing one child's chance of being covered, the projected balance by age, and suggested monthly amounts." />
+            <img class="dark" src="img/page-college-dark.png" width="1440" height="900" loading="lazy" alt="College in the dark theme." />
+          </figure>
+        </article>
+
+        <article class="feature" id="chat">
+          <div>
+            <div class="tag">Assistant</div>
+            <h3>Chat</h3>
+            <p class="ask">Can I just ask?</p>
+            <p>
+              A local AI assistant that answers questions about your finances by running the app's own calculations. It
+              talks to a model on your own computer: Ollama, or an OpenAI-compatible local server such as LM Studio,
+              llama.cpp, Jan, LocalAI or vLLM. Only a port can be set, never another computer.
+            </p>
+            <p>Optional. Everything else works without a local model.</p>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/page-chat-light.png" width="805" height="450" loading="lazy" alt="Chat: suggested questions, such as what if I took a three-month unpaid sabbatical next year, and a box to ask about your finances." />
+            <img class="dark" src="img/page-chat-dark.png" width="805" height="450" loading="lazy" alt="Chat's suggested questions in the dark theme." />
+          </figure>
+        </article>
+
+        <article class="feature" id="reminders">
+          <div>
+            <div class="tag">Settings</div>
+            <h3>Check-in reminders</h3>
+            <p class="ask">A nudge when it's been a while.</p>
+            <p>
+              Off until you turn them on. On Windows the app adds a daily scheduled task that shows a reminder on your
+              desktop when the app hasn't been opened in the time you choose.
+            </p>
+            <p>
+              Optionally it emails you through your own mail server, or sends a push notification to your own ntfy topic.
+              A reminder says only how long it has been since you last opened the app: no figures, names or accounts.
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="light" src="img/page-reminders-light.png" width="1440" height="900" loading="lazy" alt="Reminders settings: how often to be reminded, by desktop prompt, email or ntfy push, and the full text a reminder carries." />
+            <img class="dark" src="img/page-reminders-dark.png" width="1440" height="900" loading="lazy" alt="Reminders settings in the dark theme." />
+          </figure>
+        </article>
+
+        <div class="also" id="also">
+          <h3>Also in the app</h3>
+          <ul class="rows">
+            <li>Glossary <span>plain-English definitions of the finance terms used in the app, also shown beside inputs and figures</span></li>
+            <li>Profile &amp; Setup <span>a setup wizard the first time; income per source and per person; a backup download</span></li>
+          </ul>
+          <ul class="rows">
+            <li>Any bank's CSV <span>confirm which column is the date, description and amount once, and later files import on their own</span></li>
+            <li>Display <span>a reading level, a light or dark theme, and four palettes, one chosen to stay distinct for colorblind readers</span></li>
+          </ul>
+        </div>
+
+        <div class="cta next">
+          <a class="button" href="index.html#download">Download for Mac or Windows</a>
+          <a href="index.html#privacy">Why it stays private</a>
+        </div>
+      </section>
+
+      <div class="disclaimer" role="note">
+        <strong>Not financial advice.</strong>
+        <p>
+          This is a planning tool built on public tax rules and market assumptions. Treat its numbers as informed
+          estimates, and check big decisions with a qualified professional.
+        </p>
+      </div>
+    </main>
+
+    <footer class="foot wrap">
+      <p>
+        This page's fonts, images and scripts are served with it: nothing loads from a CDN, and there are no cookies or
+        analytics. The theme you pick is remembered in this browser only.
+      </p>
+      <p>Screenshots show the app's made-up demo household. Every name, balance and figure in them is invented.</p>
+    </footer>
+  </body>
+</html>

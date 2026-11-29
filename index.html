@@ -9,7 +9,7 @@
     <title>Wayfinder Finance</title>
     <meta
       name="description"
-      content="A personal finance and retirement-planning app that runs entirely on your own computer. No cloud, no bank logins, no telemetry, no online AI."
+      content="A personal finance and retirement-planning app that runs entirely on your own computer. No cloud, no bank logins, no tracking, no online AI."
     />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
@@ -22,7 +22,8 @@
       <div class="wrap">
         <a class="brand" href="#main"><img src="favicon.svg" alt="" width="28" height="28" />Wayfinder Finance</a>
         <nav aria-label="Sections">
-          <a href="#features">Features</a>
+          <a href="#features">What it does</a>
+          <a href="deep-dive.html">Deep dive</a>
           <a href="#privacy">Privacy</a>
           <a href="#download">Download</a>
         </nav>
@@ -34,8 +35,8 @@
       <div class="head">
         <h1>Your whole financial picture, kept on your own computer.</h1>
         <p class="lede">
-          Import your bank and credit-card statements, see where your money goes, and stress-test your retirement,
-          college and big-decision plans, all from one consistent picture of your finances.
+          See where your money goes, and check whether your plans for retirement, college and big decisions hold up.
+          It runs entirely on your computer: nothing to sign up for, no cloud, no bank logins.
         </p>
         <div class="cta">
           <a class="button" href="#download">Download for Mac or Windows</a>
@@ -46,22 +47,22 @@
           <li class="stat">
             <span class="label">Runs on</span>
             <span class="value">Your computer</span>
-            <span class="detail">a small server only your own machine can reach</span>
+            <span class="detail">no account, no sign-up</span>
           </li>
           <li class="stat">
             <span class="label">Bank logins</span>
             <span class="value">None</span>
-            <span class="detail">you download statement CSVs and import them</span>
+            <span class="detail">you import the statements you download</span>
           </li>
           <li class="stat">
-            <span class="label">Telemetry</span>
+            <span class="label">Tracking</span>
             <span class="value">None</span>
-            <span class="detail">nothing about you or your use is sent anywhere</span>
+            <span class="detail">nothing about you is sent anywhere</span>
           </li>
           <li class="stat">
             <span class="label">AI</span>
             <span class="value">Local only</span>
-            <span class="detail">optional, on a model running on your computer</span>
+            <span class="detail">optional, and it runs on your computer</span>
           </li>
         </ul>
 
@@ -71,7 +72,7 @@
             src="img/dashboard-light.png"
             width="1440"
             height="900"
-            alt="The Dashboard: a strip of four headline figures (plan on track, net worth, monthly surplus, five things that need you) above three numbered readings: where you stand, what changed this month, and what needs you."
+            alt="The Dashboard: whether the plan is on track, net worth, the money left over each month and what needs attention, then savings rate, this month's spending and the next steps."
           />
           <img
             class="dark"
@@ -79,340 +80,134 @@
             width="1440"
             height="900"
             loading="lazy"
-            alt="The Dashboard in the dark theme: a strip of four headline figures above three numbered readings: where you stand, what changed this month, and what needs you."
+            alt="The Dashboard in the dark theme: whether the plan is on track, net worth, the money left over each month and what needs attention."
           />
           <figcaption>
-            The Dashboard, showing the app's synthetic demo household. Every figure in these screenshots is made up.
+            The Dashboard, with the app's made-up demo household. Every name and number in these pictures is invented.
           </figcaption>
         </figure>
       </div>
 
-      <section id="what" aria-labelledby="what-title">
-        <div class="section-head">
-          <h2 id="what-title">What it is</h2>
-          <p>A local-only personal finance and retirement planner</p>
-        </div>
-        <div class="readings">
-          <div class="reading">
-            <div class="reading-head"><span class="num ink-a">1</span><h3>What it answers</h3></div>
-            <ul class="rows">
-              <li class="q">Where does my money actually go each month, and how much am I really saving?</li>
-              <li class="q">Will my savings last through retirement, and what pays for each year once I stop working?</li>
-              <li class="q">How much should I put into each kid's 529?</li>
-              <li class="q">What happens if I take a sabbatical, move to another state, or buy a rental?</li>
-            </ul>
-          </div>
-          <div class="reading">
-            <div class="reading-head"><span class="num ink-b">2</span><h3>Who it's for</h3></div>
-            <ul class="rows">
-              <li>
-                The person in a household who does the planning
-                <span>who sits down every few weeks for a deliberate session at a desktop or laptop</span>
-              </li>
-              <li>
-                Each session starts with what changed, and what needs you
-                <span>import new statements, check that spending is categorized, see whether the plan still holds</span>
-              </li>
-              <li>
-                Explained at the level you choose
-                <span>plain English, comfortable or expert: the same figures at three depths, never three different answers</span>
-              </li>
-            </ul>
-          </div>
-          <div class="reading">
-            <div class="reading-head"><span class="num ink-c">3</span><h3>What it needs from you</h3></div>
-            <ul class="rows">
-              <li>Your household's facts <span>a setup wizard asks for ages, filing status, state, income and contributions</span></li>
-              <li>Your accounts and balances <span>added by hand, or from a brokerage positions export</span></li>
-              <li>
-                Statement CSVs from your bank's website
-                <span>three or more months gives meaningful spending numbers; twelve is better</span>
-              </li>
-            </ul>
-            <p class="note">
-              Every page draws on one engine, so a number means the same thing wherever it appears.
-            </p>
-          </div>
-        </div>
-      </section>
-
       <section id="features" aria-labelledby="features-title">
         <div class="section-head">
-          <h2 id="features-title">What each page answers</h2>
-          <p>Each page opens with its headline figures, then up to three numbered readings</p>
+          <h2 id="features-title">What it does</h2>
+          <p>Three things it helps you with</p>
         </div>
 
-        <article class="feature" id="dashboard">
+        <article class="feature">
           <div>
-            <div class="tag">Overview</div>
-            <h3>Dashboard</h3>
-            <p class="ask">Where do things stand right now?</p>
+            <h3><span class="num ink-a">1</span> See where your money goes</h3>
+            <p class="ask">Where does my money actually go each month, and how much am I really saving?</p>
             <p>
-              Net worth, monthly surplus, savings rate and retirement success at a glance. How your wealth splits across
-              tax buckets, how this month's spending is pacing, and a <strong>Path to FI</strong>: your FI number, how far
-              along you are, and Coast FI.
+              Download statements from your bank's website and drop them in. Wayfinder sorts your spending into
+              categories, spots your bills and subscriptions, and shows where each month's pay went.
             </p>
-            <p>
-              A list of things that need attention: uncategorized transactions, stale balances, price increases, and the
-              yearly check-in when it's due.
-            </p>
+            <p>Your net worth, accounts and savings goals sit alongside, and every page uses the same numbers.</p>
+            <p><a class="more-link" href="deep-dive.html#cashflow">More about Cash Flow, Accounts, Investments and Goals</a></p>
           </div>
           <figure class="shot">
-            <img class="light" src="img/dashboard-light.png" width="1440" height="900" loading="lazy" alt="The Dashboard's three readings: savings rate, path to FI and what you own; this month's spending against a usual month; and the next steps and goals." />
-            <img class="dark" src="img/dashboard-dark.png" width="1440" height="900" loading="lazy" alt="The Dashboard's three readings in the dark theme." />
+            <img class="light" src="img/cashflow-light.png" width="688" height="438" loading="lazy" alt="Where income went over six months: pay flowing into taxes, savings taken from pay, fixed bills, everyday spending, college and goal savings, and what was left over." />
+            <img class="dark" src="img/cashflow-dark.png" width="688" height="438" loading="lazy" alt="Where income went over six months, in the dark theme." />
           </figure>
         </article>
 
-        <article class="feature" id="cashflow">
+        <article class="feature">
           <div>
-            <div class="tag">Money</div>
-            <h3>Cash Flow</h3>
-            <p class="ask">Where does my money go?</p>
+            <h3><span class="num ink-b">2</span> See if your plans hold up</h3>
+            <p class="ask">Will my savings last through retirement? How much should go into each child's college fund?</p>
             <p>
-              Monthly spending by type (fixed, everyday essentials, discretionary), and a Sankey diagram of where income
-              went: from gross pay through taxes and savings taken from pay, to spending by kind and what was left over.
-              Click any month to see and fix the transactions behind it.
+              Wayfinder plays out thousands of possible futures for the markets and shows the range of outcomes in
+              today's dollars, with taxes and Social Security included. Change your retirement age or spending and see
+              what moves.
             </p>
-            <ul>
-              <li><strong>Transactions:</strong> sort uncategorized merchants, search and edit anything. A fix can apply to the whole merchant and to future imports.</li>
-              <li><strong>Recurring:</strong> bills and subscriptions found automatically, with cadence, next expected date and price changes.</li>
-              <li><strong>Budgets:</strong> a pace marker per category. Bills like rent are judged on the full month.</li>
-              <li><strong>Import and Rules:</strong> drop in statement CSVs; repeated files and overlapping rows are skipped. Preview exactly which transactions a rule will change before you save it.</li>
-            </ul>
+            <p>The same goes for each child's college savings (a 529 plan): the chance it covers college, and what to put in each month.</p>
+            <figure class="shot inline-shot">
+              <img class="light" src="img/college-light.png" width="384" height="196" loading="lazy" alt="College: a grid of 100 dots, 37 filled, showing a 37% chance the college savings cover the planned share of each year." />
+              <img class="dark" src="img/college-dark.png" width="384" height="196" loading="lazy" alt="College's grid of 100 dots, in the dark theme." />
+            </figure>
+            <p><a class="more-link" href="deep-dive.html#retirement">More about Retirement and College</a></p>
           </div>
           <figure class="shot">
-            <img class="light" src="img/cashflow-light.png" width="1440" height="900" loading="lazy" alt="Cash Flow: monthly spending bars by type on the left, and a Sankey diagram on the right showing gross pay flowing into taxes, pre-tax savings, spending by kind, college and goal savings, and surplus." />
-            <img class="dark" src="img/cashflow-dark.png" width="1440" height="900" loading="lazy" alt="Cash Flow with its Sankey diagram, in the dark theme." />
+            <img class="light" src="img/retirement-light.png" width="800" height="712" loading="lazy" alt="Retirement: the share of simulated futures where the money lasts, and a chart of the range of savings by age, from the middle outcome out to the best and worst tenths." />
+            <img class="dark" src="img/retirement-dark.png" width="800" height="712" loading="lazy" alt="Retirement's range of outcomes by age, in the dark theme." />
           </figure>
         </article>
 
-        <article class="feature" id="accounts">
+        <article class="feature">
           <div>
-            <div class="tag">Money</div>
-            <h3>Accounts</h3>
-            <p class="ask">What do I own, and where does it sit?</p>
-            <p>
-              Balances by account, how investments split across taxable, traditional, Roth and HSA accounts, and positions
-              imported from brokerage exports. Each account type gets the controls that fit it: positions for investments,
-              one balance for checking and savings, loan terms for debts.
-            </p>
-            <p>
-              Loans and credit-card balances count against net worth, with a payoff planner that compares extra payments,
-              avalanche and snowball.
-            </p>
-          </div>
-          <figure class="shot">
-            <img class="light" src="img/accounts-light.png" width="1440" height="900" loading="lazy" alt="Accounts: net worth, invested, cash and owed in the strip, accounts grouped by kind, and totals for net worth, retirement-investable money, cash reserves, real-estate equity and debt." />
-            <img class="dark" src="img/accounts-dark.png" width="1440" height="900" loading="lazy" alt="Accounts in the dark theme." />
-          </figure>
-        </article>
-
-        <article class="feature" id="investments">
-          <div>
-            <div class="tag">Money</div>
-            <h3>Investments</h3>
-            <p class="ask">Is my money invested the way I mean it to be?</p>
-            <ul>
-              <li><strong>Your mix</strong> against a target you choose, and the trades that would rebalance it, made inside 401(k)s, IRAs and HSAs first so selling owes no tax.</li>
-              <li><strong>Asset location:</strong> the yearly tax your taxable account's income costs at your rates, and how much less it would be with the same mix placed differently.</li>
-              <li><strong>Fees:</strong> each fund's expense ratio, what it costs this year and by retirement, and an option to include fees in the plan's returns.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <img class="light" src="img/investments-light.png" width="1440" height="900" loading="lazy" alt="Investments: your mix, where holdings sit for taxes with the yearly tax drag and a possible saving, and what your funds charge." />
-            <img class="dark" src="img/investments-dark.png" width="1440" height="900" loading="lazy" alt="Investments in the dark theme." />
-          </figure>
-        </article>
-
-        <article class="feature" id="goals">
-          <div>
-            <div class="tag">Money</div>
-            <h3>Goals</h3>
-            <p class="ask">Am I saving enough for the things before retirement?</p>
-            <p>
-              Savings goals with their progress and the monthly amount needed to hit each target date. A goal can take its
-              progress from an account's balance, and needs come before wants in the Advisor's steps.
-            </p>
-          </div>
-          <figure class="shot">
-            <img class="light" src="img/goals-light.png" width="1440" height="900" loading="lazy" alt="Goals: amount saved, what the deadlines need each month and what you contribute, with each goal's progress bar and a form to add a goal." />
-            <img class="dark" src="img/goals-dark.png" width="1440" height="900" loading="lazy" alt="Goals in the dark theme." />
-          </figure>
-        </article>
-
-        <article class="feature" id="retirement">
-          <div>
-            <div class="tag">Planning</div>
-            <h3>Retirement</h3>
-            <p class="ask">Will my money last?</p>
-            <p>
-              Thousands of simulated market paths, shown as a range of outcomes in today's dollars, including taxes, Social
-              Security, required minimum distributions, pre-Medicare healthcare and Medicare IRMAA surcharges. Move any
-              input to explore a what-if; results are compared against your saved plan until you save.
-            </p>
-            <ul>
-              <li><strong>Income by age:</strong> what pays for each year, and how much goes to taxes.</li>
-              <li><strong>Bridge to 59½:</strong> for early retirement, what pays for the years before 401(k) and IRA money is penalty-free.</li>
-              <li><strong>Insights:</strong> your path to financial independence and which inputs move your odds the most.</li>
-              <li><strong>Roth conversions</strong> and <strong>Social Security:</strong> strategies side by side, and the result for every claiming age from 62 to 70.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <img class="light" src="img/retirement-light.png" width="1440" height="900" loading="lazy" alt="Retirement: plan inputs on the left, the success rate and median outcomes at the top, and a Monte Carlo projection chart with 10th to 90th and 25th to 75th percentile bands and the median line." />
-            <img class="dark" src="img/retirement-dark.png" width="1440" height="900" loading="lazy" alt="Retirement's Monte Carlo projection in the dark theme." />
-          </figure>
-        </article>
-
-        <article class="feature" id="advisor">
-          <div>
-            <div class="tag">Planning</div>
-            <h3>Advisor</h3>
+            <h3><span class="num ink-c">3</span> Know what to look at next</h3>
             <p class="ask">What should I do next, and what if…?</p>
             <p>
-              Prioritized recommendations: high-interest debt, emergency fund, idle cash, maxing your 401(k) and HSA,
-              catch-up contributions, backdoor Roth and plan risk. What-if scenarios for a sabbatical, relocating to
-              another state, or buying a rental property, each measured against your saved plan.
+              It lists next steps in order, like paying off high-interest debt or building an emergency fund. You can
+              also try what-ifs: a sabbatical, a move to another state, or buying a rental.
             </p>
-            <p>
-              <strong>This year</strong> tracks what you've contributed against your plan and each limit, and holds the
-              yearly check-in.
-            </p>
+            <p>It explains what the numbers mean. The decisions stay yours.</p>
+            <p><a class="more-link" href="deep-dive.html#advisor">More about the Advisor</a></p>
           </div>
-          <figure class="shot">
-            <img class="light" src="img/advisor-light.png" width="1440" height="900" loading="lazy" alt="Advisor: the order of steps from budget to other goals, the current step explained, and what else is coming up." />
-            <img class="dark" src="img/advisor-dark.png" width="1440" height="900" loading="lazy" alt="Advisor in the dark theme." />
-          </figure>
-        </article>
-
-        <article class="feature" id="college">
-          <div>
-            <div class="tag">Planning</div>
-            <h3>College</h3>
-            <p class="ask">How much should go into each 529?</p>
-            <p>
-              Each child's chance of being covered, a recommended monthly contribution, the projected 529 balance by age,
-              and the trade-off between falling short and over-saving.
-            </p>
-          </div>
-          <figure class="shot">
-            <img class="light" src="img/college-light.png" width="1440" height="900" loading="lazy" alt="College: 529 balances and contributions, a field of 100 dots showing one child's chance of being covered, the projected balance by age, and suggested monthly amounts." />
-            <img class="dark" src="img/college-dark.png" width="1440" height="900" loading="lazy" alt="College in the dark theme." />
-          </figure>
-        </article>
-
-        <article class="feature" id="chat">
-          <div>
-            <div class="tag">Assistant</div>
-            <h3>Chat</h3>
-            <p class="ask">Can I just ask?</p>
-            <p>
-              A local AI assistant that answers questions about your finances by running the app's own calculations. It
-              talks to a model on your own computer: Ollama, or an OpenAI-compatible local server such as LM Studio,
-              llama.cpp, Jan, LocalAI or vLLM. Only a port can be set, never another computer.
-            </p>
-            <p>Optional. Everything else works without a local model.</p>
-          </div>
-          <figure class="shot">
-            <img class="light" src="img/chat-light.png" width="810" height="460" loading="lazy" alt="Chat: suggested questions, such as what if I took a three-month unpaid sabbatical next year, and a box to ask about your finances." />
-            <img class="dark" src="img/chat-dark.png" width="810" height="460" loading="lazy" alt="Chat's suggested questions in the dark theme." />
-          </figure>
-        </article>
-
-        <article class="feature" id="reminders">
-          <div>
-            <div class="tag">Settings</div>
-            <h3>Check-in reminders</h3>
-            <p class="ask">A nudge when it's been a while.</p>
-            <p>
-              Off until you turn them on. On Windows the app adds a daily scheduled task that shows a reminder on your
-              desktop when the app hasn't been opened in the time you choose.
-            </p>
-            <p>
-              Optionally it emails you through your own mail server, or sends a push notification to your own ntfy topic.
-              A reminder says only how long it has been since you last opened the app: no figures, names or accounts.
-            </p>
-          </div>
-          <figure class="shot">
-            <img class="light" src="img/reminders-light.png" width="1440" height="900" loading="lazy" alt="Reminders settings: how often to be reminded, by desktop prompt, email or ntfy push, and the full text a reminder carries." />
-            <img class="dark" src="img/reminders-dark.png" width="1440" height="900" loading="lazy" alt="Reminders settings in the dark theme." />
+          <figure class="shot left-half">
+            <img class="light" src="img/advisor-light.png" width="774" height="534" loading="lazy" alt="The Advisor: the order of steps from a budget and an emergency fund through retirement savings, each marked done, now or ahead, beside the current step, paying off high-interest debt, with what the debt costs each year and how long paying it off would take." />
+            <img class="dark" src="img/advisor-dark.png" width="774" height="534" loading="lazy" alt="The Advisor's order of steps and current step, in the dark theme." />
           </figure>
         </article>
 
         <div class="also">
-          <h3>Also in the app</h3>
+          <h3>Also included</h3>
           <ul class="rows">
-            <li>Glossary <span>plain-English definitions of the finance terms used in the app, also shown beside inputs and figures</span></li>
-            <li>Profile &amp; Setup <span>a setup wizard the first time; income per source and per person; a backup download</span></li>
+            <li>Ask in plain words <span>an optional assistant on your own computer, answering with the app's own calculations</span></li>
+            <li>Explained at your level <span>plain English, comfortable or expert: the numbers stay the same</span></li>
           </ul>
           <ul class="rows">
-            <li>Any bank's CSV <span>confirm which column is the date, description and amount once, and later files import on their own</span></li>
-            <li>Display <span>a reading level, a light or dark theme, and four palettes, one chosen to stay distinct for colorblind readers</span></li>
+            <li>Check-in reminders <span>off until you turn them on, and they never mention your money</span></li>
+            <li>Built for US households <span>US dollars, with 2026 federal and state income tax rules</span></li>
           </ul>
         </div>
+
+        <p class="deep-link">
+          <a href="deep-dive.html">Every page, in more detail</a>
+          <span>all ten pages of the app, what each one answers, and a full screenshot of each</span>
+        </p>
       </section>
 
       <section id="privacy" aria-labelledby="privacy-title">
         <div class="section-head">
-          <h2 id="privacy-title">Privacy and security</h2>
-          <p>Your financial data is about as sensitive as data gets</p>
+          <h2 id="privacy-title">Privacy</h2>
+          <p>Your financial data stays on your computer</p>
         </div>
-        <p class="intro">The app is built to keep your data on your machine.</p>
         <dl class="terms">
           <div class="term">
-            <dt>Local only</dt>
+            <dt>No account, no cloud, no bank logins</dt>
             <dd>
-              The app runs a small web server bound to <code>localhost</code>. Only your own computer can reach it;
-              nothing is exposed on your network or the internet.
+              There's nothing to sign up for and no server of ours. The app never connects to your bank: you download
+              statements from your bank's website and import them yourself.
             </dd>
           </div>
           <div class="term">
-            <dt>No cloud, no accounts, no bank logins</dt>
+            <dt>Nothing sent anywhere</dt>
             <dd>
-              There's no sign-up and no server of ours. The app never connects to your bank: you download statement CSVs
-              from your bank's website yourself and import them.
+              No tracking and no online AI. The one thing that can leave your computer is a check-in reminder you turn
+              on, and it says only how long it's been since you opened the app.
             </dd>
           </div>
           <div class="term">
-            <dt>No telemetry</dt>
-            <dd>
-              The app sends nothing about you or how you use it anywhere. Fonts, icons and scripts are bundled with the
-              app, and nothing loads from a CDN.
-            </dd>
-          </div>
-          <div class="term">
-            <dt>Local AI only</dt>
-            <dd>
-              The optional Chat page talks to a model running on your own computer. Your data is never sent to an online
-              AI service.
-            </dd>
-          </div>
-          <div class="term">
-            <dt>Reminders say nothing about your money</dt>
-            <dd>
-              Check-in reminders are off until you turn them on. By email or push, they are the one thing the app sends off
-              your computer, and they say only how long it has been since you last opened it.
-            </dd>
-          </div>
-          <div class="term">
-            <dt>One file holds everything</dt>
-            <dd>
-              All your data lives in a single SQLite file in your home folder. To start over, quit the app and delete that
-              folder. Nothing is stored anywhere else.
-            </dd>
+            <dt>One file, on your computer</dt>
+            <dd>Everything lives in a single file in your home folder. To start over, delete it.</dd>
           </div>
         </dl>
         <p class="note">
-          The installer includes everything the app needs. The internet is used only to download it, optionally a local
-          model, and to deliver email or push reminders if you turn them on.
+          Tip: turn on disk encryption (FileVault on a Mac, BitLocker or Device Encryption on Windows). The data file
+          itself isn't encrypted, so this is what protects it if your laptop is lost.
         </p>
 
-        <h3 class="subhead">What you should do</h3>
-        <ul class="rows">
-          <li>Turn on disk encryption <span>FileVault on macOS, BitLocker or Device Encryption on Windows. The data file itself isn't encrypted.</span></li>
-          <li>Never share or upload your data file <span>don't email it, put it in a shared folder, or commit it to git</span></li>
-          <li>Keep backups private <span>Time Machine and File History include the data file automatically</span></li>
-          <li>Delete statement CSVs from your Downloads folder after importing them <span>if you don't need them</span></li>
-        </ul>
+        <details class="more">
+          <summary>More about keeping it safe</summary>
+          <ul class="rows">
+            <li>Only your computer can reach it <span>the app runs a small web server bound to <code>localhost</code>; nothing is exposed on your network or the internet</span></li>
+            <li>Everything is bundled <span>fonts, icons and scripts come with the app, and nothing loads from elsewhere</span></li>
+            <li>Never share or upload your data file <span>don't email it, put it in a shared folder, or commit it to git</span></li>
+            <li>Keep backups private <span>Time Machine and File History include the data file automatically</span></li>
+            <li>Delete statement CSVs from your Downloads folder after importing them <span>if you don't need them</span></li>
+          </ul>
+        </details>
       </section>
 
       <section id="download" aria-labelledby="download-title">
@@ -487,126 +282,119 @@
           <p class="release-notes-body" id="release-notes-body"></p>
         </div>
 
-        <div class="two">
-          <div>
-            <h3 class="subhead">First-time setup</h3>
-            <p class="note">
-              The installers aren't signed with a paid Apple or Microsoft certificate, so your computer shows a one-time
-              warning the first time you open the app.
-            </p>
-            <div class="tabs" role="tablist" aria-label="Setup steps by system">
-              <button class="tab" type="button" role="tab" id="tab-mac" aria-controls="panel-mac" aria-selected="true">
-                macOS
-              </button>
-              <button class="tab" type="button" role="tab" id="tab-win" aria-controls="panel-win" aria-selected="false">
-                Windows
-              </button>
-            </div>
-
-            <div class="panel" id="panel-mac" role="tabpanel" aria-labelledby="tab-mac">
-              <ol class="steps">
-                <li>
-                  <div>
-                    <strong>Install</strong>
-                    Open the downloaded <code>.dmg</code> and drag <strong>Wayfinder Finance</strong> onto the
-                    <strong>Applications</strong> folder.
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <strong>Open it</strong>
-                    Double-click <strong>Wayfinder Finance</strong> in Applications. macOS says it &ldquo;could not
-                    verify&rdquo; the app: click <strong>Done</strong>, not Move to Trash.
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <strong>Allow it once</strong>
-                    <ul class="sub-steps">
-                      <li>Open <strong>System Settings &rarr; Privacy &amp; Security</strong>.</li>
-                      <li>Scroll to the message about <strong>Wayfinder Finance</strong> and click <strong>Open Anyway</strong>.</li>
-                      <li>Enter your Mac password if asked, then click <strong>Open Anyway</strong> once more.</li>
-                    </ul>
-                    <p class="note">
-                      On macOS 14 or earlier: right-click the app in Applications, choose <strong>Open</strong>, then
-                      click <strong>Open</strong>.
-                    </p>
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <strong>You're in</strong>
-                    Your browser opens to Wayfinder Finance after a few seconds. The very first start can take up to a
-                    minute.
-                  </div>
-                </li>
-              </ol>
-            </div>
-
-            <div class="panel" id="panel-win" role="tabpanel" aria-labelledby="tab-win" hidden>
-              <ol class="steps">
-                <li>
-                  <div>
-                    <strong>Install</strong>
-                    Double-click <code>Wayfinder-Finance-Windows-Setup.exe</code>.
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <strong>Allow it once</strong>
-                    If a blue &ldquo;Windows protected your PC&rdquo; message appears, click <strong>More info</strong>,
-                    then <strong>Run anyway</strong>. You only see this while installing.
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <strong>Finish the installer</strong>
-                    No administrator password is needed.
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <strong>You're in</strong>
-                    Open <strong>Wayfinder Finance</strong> from the Start menu or the desktop shortcut. Your browser opens
-                    to the app.
-                  </div>
-                </li>
-              </ol>
-            </div>
+        <div class="setup">
+          <h3 class="subhead">Opening it the first time</h3>
+          <p class="note">
+            The installers aren't signed with a paid Apple or Microsoft certificate, so your computer shows a one-time
+            warning the first time you open the app.
+          </p>
+          <div class="tabs" role="tablist" aria-label="Setup steps by system">
+            <button class="tab" type="button" role="tab" id="tab-mac" aria-controls="panel-mac" aria-selected="true">
+              macOS
+            </button>
+            <button class="tab" type="button" role="tab" id="tab-win" aria-controls="panel-win" aria-selected="false">
+              Windows
+            </button>
           </div>
 
-          <div>
-            <h3 class="subhead">Everyday use</h3>
-            <ul class="rows">
-              <li>Start on Profile &amp; Setup <span>then import statement CSVs under Cash Flow &rarr; Import</span></li>
+          <div class="panel" id="panel-mac" role="tabpanel" aria-labelledby="tab-mac">
+            <ol class="steps">
               <li>
-                Closing it
-                <span>close the browser tab when you're done; the app stops itself about ten minutes later</span>
+                <div>
+                  <strong>Install</strong>
+                  Open the downloaded <code>.dmg</code> and drag <strong>Wayfinder Finance</strong> onto the
+                  <strong>Applications</strong> folder.
+                </div>
               </li>
               <li>
-                Updating
-                <span>download the newest installer from this page and install it over the old one. Your data is never touched, and it upgrades itself on the next start.</span>
+                <div>
+                  <strong>Open it</strong>
+                  Double-click <strong>Wayfinder Finance</strong> in Applications. macOS says it &ldquo;could not
+                  verify&rdquo; the app: click <strong>Done</strong>, not Move to Trash.
+                </div>
               </li>
-            </ul>
+              <li>
+                <div>
+                  <strong>Allow it once</strong>
+                  <ul class="sub-steps">
+                    <li>Open <strong>System Settings &rarr; Privacy &amp; Security</strong>.</li>
+                    <li>Scroll to the message about <strong>Wayfinder Finance</strong> and click <strong>Open Anyway</strong>.</li>
+                    <li>Enter your Mac password if asked, then click <strong>Open Anyway</strong> once more.</li>
+                  </ul>
+                  <p class="note">
+                    On macOS 14 or earlier: right-click the app in Applications, choose <strong>Open</strong>, then
+                    click <strong>Open</strong>.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>You're in</strong>
+                  Your browser opens to Wayfinder Finance after a few seconds. The very first start can take up to a
+                  minute.
+                </div>
+              </li>
+            </ol>
+          </div>
 
-            <h3 class="subhead">Where your data lives</h3>
-            <ul class="rows">
-              <li>macOS <span><code>~/.wayfinder_finance/data.db</code></span></li>
-              <li>Windows <span><code>C:\Users\&lt;you&gt;\.wayfinder_finance\data.db</code></span></li>
-            </ul>
-            <p class="note">The exact path is shown in the app's sidebar.</p>
-
-            <h3 class="subhead">Optional: turn on Chat</h3>
-            <p>
-              Install <a href="https://ollama.com" rel="noreferrer">Ollama</a> and download a model once (about 5 GB):
-            </p>
-            <pre><code>ollama pull llama3.1:8b</code></pre>
-            <p class="note">
-              Prefer LM Studio, llama.cpp's server, Jan, LocalAI or vLLM? Start its local server, then choose
-              <strong>OpenAI-compatible server</strong> and its port under Settings &rarr; Model &amp; reminders.
-            </p>
+          <div class="panel" id="panel-win" role="tabpanel" aria-labelledby="tab-win" hidden>
+            <ol class="steps">
+              <li>
+                <div>
+                  <strong>Install</strong>
+                  Double-click <code>Wayfinder-Finance-Windows-Setup.exe</code>.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Allow it once</strong>
+                  If a blue &ldquo;Windows protected your PC&rdquo; message appears, click <strong>More info</strong>,
+                  then <strong>Run anyway</strong>. You only see this while installing.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Finish the installer</strong>
+                  No administrator password is needed.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>You're in</strong>
+                  Open <strong>Wayfinder Finance</strong> from the Start menu or the desktop shortcut. Your browser opens
+                  to the app.
+                </div>
+              </li>
+            </ol>
           </div>
         </div>
+
+        <details class="more">
+          <summary>After you install</summary>
+          <ul class="rows">
+            <li>Start on Profile &amp; Setup <span>a short setup asks about your household, then import statements under Cash Flow &rarr; Import</span></li>
+            <li>
+              Closing it
+              <span>close the browser tab when you're done; the app stops itself about ten minutes later</span>
+            </li>
+            <li>
+              Updating
+              <span>download the newest installer from this page and install it over the old one. Your data is never touched, and it upgrades itself on the next start.</span>
+            </li>
+            <li>macOS: where your data lives <span><code>~/.wayfinder_finance/data.db</code></span></li>
+            <li>Windows: where your data lives <span><code>C:\Users\&lt;you&gt;\.wayfinder_finance\data.db</code></span></li>
+          </ul>
+
+          <h3 class="subhead">Optional: turn on Chat</h3>
+          <p>
+            Install <a href="https://ollama.com" rel="noreferrer">Ollama</a> and download a model once (about 5 GB):
+          </p>
+          <pre><code>ollama pull llama3.1:8b</code></pre>
+          <p class="note">
+            Prefer LM Studio, llama.cpp's server, Jan, LocalAI or vLLM? Start its local server, then choose
+            <strong>OpenAI-compatible server</strong> and its port under Settings &rarr; Model &amp; reminders.
+          </p>
+        </details>
       </section>
 
       <div class="disclaimer" role="note">
@@ -624,7 +412,7 @@
         analytics. To show the latest version number, it asks GitHub (which hosts this page) for the newest release. The
         theme you pick is remembered in this browser only.
       </p>
-      <p>Screenshots show the app's synthetic demo household. Every name, balance and figure in them is made up.</p>
+      <p>Screenshots show the app's made-up demo household. Every name, balance and figure in them is invented.</p>
       <p id="footer-repo"></p>
     </footer>
 
